@@ -1,11 +1,11 @@
 load("//xnu:subproject_defs.bzl", "subproject_library_args")
 
-_LLVM_REV = "392dfff97d29b59d77e5cac6d4b6ef2585fe7117"
+_LLVM_REV = "7c3d7ba8e1983b8811781585f5e74e67d72f04f4"
 
 http_archive(
     name = "llvm-project",
     urls = ["https://github.com/llvm/llvm-project/archive/{}.tar.gz".format(_LLVM_REV)],
-    sha256 = "d6dd769a5c981bc0ec5d877e55ca141e826aca1bca5c5e7d6128e70341dd3ae0",
+    sha256 = "d83d2475632e246ee3a169feb1688c7ea0667143797bbc19aff315dfa93798d4",
     strip_prefix = "llvm-project-" + _LLVM_REV,
     sub_targets = [
         "compiler-rt/lib/profile/InstrProfiling.c",

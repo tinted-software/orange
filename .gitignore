@@ -17,3 +17,4 @@ compile_commands.json
 /subprojects/llvm-build
 /third-party/rust/.cargo
 /third-party/rust/vendor
+.buckconfig.local

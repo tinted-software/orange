@@ -73,7 +73,7 @@ def kext_ldflags(slot):
         "-nostdlib",
         "-nostdlib++",
         "-Wl,-kext",
-        "--ld-path=/usr/bin/ld",
+        "--ld-path=ld64.mold",
         "-Wl,-no_fixup_chains",
         "-Wl,-segalign,0x4000",
         seg("__TEXT", "kext_text"),

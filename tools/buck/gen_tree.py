@@ -125,6 +125,10 @@ def gen_mig(args, out: Path) -> None:
         "-novouchers",
         "-migcom",
         args.mig,
+        # mig defaults to `cc` for preprocessing, which on Linux is gcc and
+        # rejects clang-only flags like `-target arm64-apple-macos…`.
+        "-cpp",
+        "clang",
         *MIG_BASE_DEFINES,
         "-target",
         args.triple,
